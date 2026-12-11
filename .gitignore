@@ -1,5 +1,11 @@
 /target
 /build
+
+# Local release builds and plugin packages
+/binaries/
+/result
+/result-*
+/*.plugin.zip
 /TODO.md
 /.intentionally-empty-file.o
 libtransport.so
