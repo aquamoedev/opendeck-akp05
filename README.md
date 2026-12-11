@@ -2,6 +2,8 @@
 
 # OpenDeck Ajazz AKP05 / Mirabox N4 Plugin
 
+[简体中文 · Mirabox N4 界面优化](README.zh-CN.md)
+
 An unofficial plugin for Mirabox N4-family devices
 
 ## Community
